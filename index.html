@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Kuiz metabolisme dan enzim</title>
+<meta name="claude:search" content="Kuiz interaktif dwibahasa (Bahasa Melayu dan Inggeris) tentang metabolisme dan enzim. Pelajar menjawab lapan soalan objektif aneka pilihan dengan rajah dan graf, menerima maklum balas serta penerangan serta-merta, kemudian melihat markah dan mengulang soalan yang salah. Metabolism and enzymes MCQ quiz, BioDrills Bab 5.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Grandstander:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc9d6,#2b1030);--ink:light-dark(#2d0f3a,#ffeaf0);--card:light-dark(#fff,#3d1a44);--deep:light-dark(#4a1a5e,#1c0821);--soft:light-dark(#5f4169,#dcb9d2);--line:light-dark(#cda6c4,#7b5183);--pick:light-dark(#4a1a5e,#ffc9d6);--onpick:light-dark(#fff,#2b1030);--ok:light-dark(#00704a,#5fe0a8);--okbg:light-dark(#d5f5e5,#12432f);--no:light-dark(#b3132f,#ff9aa8);--nobg:light-dark(#ffe1e3,#5a1526)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip;min-height:100vh}
+header{background:var(--deep);color:#fff}
+.w{max-width:1080px;margin:auto;padding-inline:max(16px,3vw)}
+header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:16px}
+h1,h2,b.l,.big{font-family:Grandstander,"Trebuchet MS",sans-serif;line-height:1.1}
+h1{font-size:32px;margin:0;font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{width:44px;height:44px;border-radius:50%;border:2px solid #b48bc2;background:none;color:#fff;font:700 16px "Atkinson Hyperlegible",sans-serif;cursor:pointer;padding:0}
+nav button.ok{background:#5fe0a8;border-color:#5fe0a8;color:#0c2b1e}
+nav button.no{background:#ff9aa8;border-color:#ff9aa8;color:#3d0712}
+nav button[aria-current]{outline:3px solid #fff;outline-offset:-7px}
+nav button.ok[aria-current],nav button.no[aria-current]{outline-color:#2d0f3a}
+main{padding-block:28px 48px}
+h2{font-size:clamp(22px,3vw,28px);font-weight:600;margin:0;text-wrap:balance}
+h2:focus{outline:0}
+i{color:var(--soft)}
+.en{margin:6px 0 0;font-style:italic;color:var(--soft)}
+.st{margin:0 0 14px}.st p{margin:0;max-width:68ch}
+.fig{background:#fff;color:#2d0f3a;border-radius:18px;padding:16px;margin:0;display:grid;place-items:center;align-content:center}
+.fig img{width:100%;max-width:520px;height:auto;display:block}
+.cols{display:grid;gap:20px;margin-top:20px}
+.cols.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.ops{display:grid;gap:10px;align-content:start}
+.ops.pic{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.op{display:flex;gap:14px;align-items:center;text-align:start;width:100%;min-height:64px;padding:10px 14px;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:16px;font:inherit;line-height:1.35;cursor:pointer}
+.op span{flex:1}.op i{display:block}
+.op b.l{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--pick);color:var(--onpick);font-size:20px;padding-top:3px}
+.op img{width:100%;height:170px;object-fit:contain;background:#fff;border-radius:10px;padding:8px;display:block}
+.op em{display:block;font-style:normal;font-weight:700}
+@media(hover:hover){.op:not(:disabled):hover{border-color:var(--pick)}}
+.op:disabled{cursor:default;opacity:1}
+.op.ok{border-color:var(--ok);background:var(--okbg)}.op.ok em{color:var(--ok)}
+.op.no{border-color:var(--no);background:var(--nobg)}.op.no em{color:var(--no)}
+button:focus-visible{outline:3px solid var(--pick);outline-offset:3px}
+header button:focus-visible{outline-color:#fff}
+.box{border:2px solid var(--ink);padding:12px 14px;border-radius:6px}
+#fb{margin-top:20px;padding:16px 18px;border-radius:16px;background:var(--okbg)}#fb.no{background:var(--nobg)}
+#fb p{margin:4px 0 0;max-width:70ch}#fb strong{font-size:19px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{min-height:48px;padding:10px 22px;border-radius:24px;border:2px solid var(--pick);background:none;color:var(--ink);font:700 17px "Atkinson Hyperlegible",sans-serif;cursor:pointer}
+.btn.p{background:var(--pick);color:var(--onpick)}
+.fig table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35;text-align:center}.fig th,.fig td{border:1px solid #2d0f3a;padding:6px 4px}.fig th:empty{border:0}.fig table i{display:block;color:#5f4169;font-weight:400}@media(max-width:480px){.fig:has(table){padding:10px 8px}.fig table{font-size:13px}}
+.big{font-size:clamp(84px,18vw,150px);font-weight:800;margin:0}
+.rev{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.rev button{height:100%}
+@media(max-width:480px){.op img{height:140px}.ops.pic{grid-template-columns:repeat(2,minmax(0,1fr))}.ops.pic .op{flex-direction:column;align-items:stretch;padding:10px}.ops.pic .op b.l{align-self:start}}
+</style></head><body>
+<header><div class="w"><h1>Kuiz metabolisme dan enzim</h1><nav id="nav" aria-label="Soalan"></nav></div></header>
+<main class="w">
+<section id="quiz"><div id="q"></div><div id="fb" role="status" hidden></div>
+<div class="act"><button class="btn" id="prev">Sebelum</button><button class="btn p" id="next">Seterusnya</button></div></section>
+<section id="res" hidden></section>
+</main>
+<script>
+{
+const Q=[
+{q:'Antara yang berikut, yang manakah melibatkan tindak balas anabolik?',e:'Which of the following involves an anabolic reaction?',o:[['Proses penguraian sebatian kepada unsur','The breakdown of compounds into elements'],['Proses sintesis sebatian daripada unsur','The synthesis of compounds from elements'],['Proses sintesis molekul kompleks daripada molekul ringkas','The synthesis of complex molecules from simple molecules'],['Proses penguraian molekul kompleks kepada molekul ringkas','The breakdown of complex molecules into simple molecules']],k:2,
+ x:'Anabolisme ialah proses sintesis molekul kompleks daripada molekul ringkas, dan proses ini menggunakan tenaga. Penguraian molekul kompleks kepada molekul ringkas (D) pula ialah katabolisme.'},
+{q:'Antara yang berikut, yang manakah adalah ciri-ciri bagi enzim?',e:'Which of the following are the characteristics of enzymes?',
+ tab:[['',['Pernyataan','Statement']],['I',['Struktur enzim akan berubah bentuk pada akhir tindak balas.','The structure of enzymes is changed at the end of a reaction.']],['II',['Enzim hanya diperlukan dalam kuantiti yang kecil sahaja.','Enzymes are only required in small amounts.']],['III',['Tindakan enzim adalah spesifik.','The action of enzymes is specific.']],['IV',['Enzim memangkinkan tindak balas sehala sahaja.','Reactions catalysed by enzymes are irreversible only.']]],
+ o:[['I dan II','I and II'],['II dan III','II and III'],['III dan IV','III and IV'],['I dan IV','I and IV']],k:1,
+ x:'Enzim boleh digunakan semula, jadi kuantiti yang kecil sudah mencukupi (II), dan setiap enzim bertindak pada substrat tertentu sahaja (III). Struktur enzim tidak berubah pada akhir tindak balas, dan kebanyakan tindak balasnya adalah berbalik.'},
+{s:'Rajah 5 menunjukkan kesan suhu terhadap kadar tindak balas enzim.',se:'Diagram 5 shows the effect of temperature on the rate of reaction of an enzyme.',q:'Antara pernyataan yang berikut, yang manakah menggambarkan Rajah 5 dengan betul?',e:'Which of the following statements best describes Diagram 5?',img:'q3',alt:'Graf kadar tindak balas melawan suhu. Kadar meningkat hingga maksimum pada 37 darjah Celsius, kemudian menurun hingga sifar pada 60 darjah Celsius',o:[['Kadar tindak balas enzim rendah','The rate of enzyme reaction is low'],['Suhu optimum kadar tindak balas enzim ialah 37 °C','The optimum temperature for the rate of enzyme reaction is 37 °C'],['Frekuensi perlanggaran berkesan antara enzim dan substrat paling tinggi pada 60 °C','The frequency of effective collisions between enzyme and substrate is highest at 60 °C']],k:1,
+ x:'Kadar tindak balas mencapai maksimum pada 37 °C, jadi itulah suhu optimum. Pada 60 °C enzim telah ternyahasli dan kadar tindak balas menjadi sifar.'},
+{q:'Antara yang berikut, langkah yang manakah dapat mengurangkan masa yang diambil bagi menanggalkan kesan kotoran pada baju yang dicuci dengan bio detergen?',e:'Which of the following steps can reduce the time taken to remove stains from clothes washed with bio detergent?',o:[['Menambah kuantiti air yang digunakan','Increase the quantity of water used'],['Meningkatkan suhu air sehingga 40 °C','Increase the temperature of the water to 40 °C'],['Membasuh baju menggunakan cucian kering','Wash the clothes using dry cleaning'],['Mengurangkan kepekatan bio detergen yang digunakan','Reduce the concentration of bio detergent used']],k:1,
+ x:'Bio detergen mengandungi enzim. Pada suhu 40 °C, enzim bertindak lebih cepat menguraikan kotoran. Menambah air atau mengurangkan bio detergen merendahkan kepekatan enzim, lalu melambatkan tindak balas.'},
+{s:'Rajah 5 menunjukkan proses penghasilan enzim ekstrasel.',se:'Diagram 5 shows the process of extracellular enzyme production.',q:'Antara bahagian yang berlabel A, B, C dan D, yang manakah adalah vesikel rembesan?',e:'Which of the parts labelled A, B, C and D is a secretory vesicle?',img:'q5',alt:'Sel yang merembeskan enzim dengan empat bahagian berlabel A, B, C dan D. A berhampiran nukleus, B dan C di bahagian tengah, D berhampiran membran plasma di bawah',o:[['Bahagian berlabel A','Part labelled A'],['Bahagian berlabel B','Part labelled B'],['Bahagian berlabel C','Part labelled C'],['Bahagian berlabel D','Part labelled D']],k:3,
+ x:'D ialah vesikel rembesan. Ia terbentuk daripada jasad Golgi dan bergerak ke membran plasma untuk membebaskan enzim ke luar sel. A ialah jalinan endoplasma kasar, B vesikel angkutan dan C jasad Golgi.'},
+{s:'Seorang kanak-kanak mengalami demam yang tinggi dan mengalami masalah ketidakhadaman.',se:'A child is having a high fever and experiences indigestion.',q:'Antara yang berikut, yang manakah punca ketidakhadaman pada kanak-kanak tersebut?',e:'Which of the following is the cause of indigestion in the child?',o:[['Perut yang berasid menyebabkan kakisan pada epitelium','Acidic stomach causes corrosion of the epithelium'],['Suhu badan yang tinggi menyebabkan enzim ternyahasli','High body temperature causes denaturation of enzymes'],['Populasi bakteria dalam kolon meningkat','The population of bacteria in the colon increases'],['Peristalsis dalam usus kecil berkurang','Peristalsis in the small intestine decreases']],k:1,
+ x:'Enzim pencernaan manusia bertindak paling baik pada kira-kira 37 °C. Suhu badan yang terlalu tinggi boleh menyebabkan enzim ternyahasli, jadi makanan tidak dapat dicernakan dengan baik.'},
+{s:'Rajah 4 menunjukkan mekanisme tindakan enzim.',se:'Diagram 4 shows the mechanism of enzyme action.',q:'Antara berikut, yang manakah P?',e:'Which of the following is P?',img:'q7',alt:'P bergabung dengan satu molekul lain yang sepadan bentuknya, kemudian terpisah semula tanpa berubah bentuk manakala molekul lain itu terurai',o:[['Substrat','Substrate'],['Tapak aktif','Active site'],['Enzim','Enzyme'],['Kompleks enzim-substrat','Enzyme-substrate complex']],k:2,
+ x:'P ialah enzim kerana bentuknya sama sebelum dan selepas tindak balas. Molekul kelabu ialah substrat, yang bergabung dengan enzim pada tapak aktif lalu terurai menjadi hasil.'},
+{s:'Terdapat beberapa faktor yang boleh mempengaruhi tindakan enzim seperti suhu dan kepekatan substrat. Sebarang perubahan ke atas struktur enzim akan mempengaruhi kadar tindak balas enzim.',se:'There are several factors that can affect the action of an enzyme, such as temperature and substrate concentration. Any changes to the enzyme structure will affect the rate of the enzyme reaction.',q:'Antara berikut, pernyataan manakah yang benar?',e:'Which of the following statements is correct?',o:[['Tapak aktif berubah bentuk dan enzim ternyahasli','The shape of the active site changes and the enzyme is denatured'],['Cas pada tapak aktif berubah dan enzim ternyahasli','The charges at the active site change and the enzyme is denatured'],['Tapak aktif berubah bentuk dan menyebabkan sebahagian substrat bergabung dengan tapak aktif','The shape of the active site changes and causes part of the substrate to bind with the active site'],['Cas pada tapak aktif berubah dan menyebabkan sebahagian substrat bergabung dengan tapak aktif','The charges at the active site change and cause part of the substrate to bind with the active site']],k:0,
+ x:'Suhu yang terlalu tinggi memutuskan ikatan yang mengekalkan struktur enzim. Tapak aktif berubah bentuk, substrat tidak lagi sepadan dengannya, dan enzim dikatakan ternyahasli. Perubahan cas pada tapak aktif pula ialah kesan perubahan pH.'}];
+const L='ABCD',$=i=>document.getElementById(i),KEY='kuiz-enzim-1';
+let s={a:Array(Q.length).fill(null),i:0,r:false};
+const good=d=>d&&Array.isArray(d.a)&&d.a.length===Q.length&&Q[d.i];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch{}};
+const left=()=>s.a.findIndex(v=>v===null);
+function draw(focus){
+ const done=left()<0;
+ $('nav').innerHTML=Q.map((q,n)=>{const v=s.a[n],c=v===null?'':v===q.k?'ok':'no';return `<button class="${c}" data-n="${n}" aria-label="Soalan ${n+1}${c?c==='ok'?', betul':', salah':''}"${!s.r&&n===s.i?' aria-current="true"':''}>${n+1}</button>`}).join('');
+ $('quiz').hidden=s.r;$('res').hidden=!s.r;
+ if(s.r)result();else{
+ const q=Q[s.i],v=s.a[s.i],fig=q.img?`<figure class="fig"><img src="img/${q.img}.png" alt="${q.alt}"></figure>`:q.tab?`<div class="fig"><table>${q.tab.map((r,i)=>`<tr>${r.map((c,j)=>{const g=i&&j?'td':'th',h=Array.isArray(c)?`${c[0]}<i lang="en">${c[1]}</i>`:c;return `<${g}>${h}</${g}>`}).join('')}</tr>`).join('')}</table></div>`:'';
+ const ops=q.o.map((o,n)=>{const c=v===null?'':n===q.k?'ok':n===v?'no':'';
+  return `<button class="op ${c}" data-o="${n}"${v===null?'':' disabled'}><b class="l">${L[n]}</b><span>${q.pic?`<img src="img/${o}.png" alt="Rajah ${L[n]}">`:`${o[0]}<i lang="en">${o[1]}</i>`}${c?`<em>${c==='ok'?'Jawapan betul':'Pilihan anda'}</em>`:''}</span></button>`}).join('');
+ $('q').innerHTML=(q.s?`<div class="st"><p>${q.s}</p><p class="en" lang="en">${q.se}</p></div>`:'')+(q.box?`<div class="st box"><p>${q.box[0]}</p><p class="en" lang="en">${q.box[1]}</p></div>`:'')+`<h2 tabindex="-1">${s.i+1}. ${q.q}</h2><p class="en" lang="en">${q.e}</p><div class="cols ${fig?'two':''}">${fig}<div class="ops ${q.pic?'pic':''}">${ops}</div></div>`;
+ const f=$('fb');f.hidden=v===null;f.className=v===q.k?'':'no';
+ f.innerHTML=v===null?'':`<strong>${v===q.k?'Betul!':`Belum tepat. Jawapannya ${L[q.k]}.`}</strong><p>${q.x}</p>`;
+ $('prev').hidden=s.i===0;
+ $('next').textContent=done?(s.i===Q.length-1||v!==null&&!s.seen?'Lihat markah':'Seterusnya'):v===null?'Langkau':'Seterusnya';
+ }
+ if(focus){scrollTo(0,0);(s.r?$('res'):$('q')).querySelector('h2').focus({preventScroll:true})}
+ save();
+}
+function result(){
+ const n=s.a.filter((v,i)=>v===Q[i].k).length,p=Math.round(n/Q.length*100);
+ $('res').innerHTML=`<p class="big">${n}/${Q.length}</p><h2 tabindex="-1">${n===Q.length?'Semua betul. Syabas!':n>=6?'Bagus! Sedikit lagi untuk markah penuh.':n>=4?'Separuh jalan. Ulang soalan yang salah.':'Baca semula penerangan, kemudian cuba lagi.'}</h2><p>Markah anda ${p}%.</p><div class="act">${n<Q.length?'<button class="btn p" id="wrong">Ulang soalan yang salah</button>':''}<button class="btn" id="again">Mula semula</button></div><ul class="rev">${Q.map((q,i)=>{const ok=s.a[i]===q.k;return `<li><button class="op ${ok?'ok':'no'}" data-n="${i}"><b class="l">${i+1}</b><span>${q.q}<em>${ok?`Betul: ${L[q.k]}`:`Anda pilih ${L[s.a[i]]}, jawapan ${L[q.k]}`}</em></span></button></li>`}).join('')}</ul>`;
+}
+function pick(n){if(s.r||s.a[s.i]!==null||!Q[s.i].o[n])return;s.a[s.i]=n;if(left()<0)s.seen=false;draw();$('next').focus({preventScroll:true});$('fb').scrollIntoView({block:'nearest'})}
+function go(n){s.i=n;s.r=false;draw(true)}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.o)pick(+b.dataset.o);
+ else if(b.dataset.n)go(+b.dataset.n);
+ else if(b.id==='prev')go(s.i-1);
+ else if(b.id==='next'){
+  if(left()<0){if(!s.seen||s.i===Q.length-1){s.seen=true;s.r=true;draw(true)}else go(s.i+1)}
+  else{let n=s.i;do n=(n+1)%Q.length;while(s.a[n]!==null);go(n)}
+ }
+ else if(b.id==='wrong'){s.a=s.a.map((v,i)=>v===Q[i].k?v:null);go(left())}
+ else if(b.id==='again'){s.a=s.a.map(()=>null);go(0)}
+});
+document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.key.length!==1)return;const n=L.indexOf(e.key.toUpperCase());if(n>=0)pick(n)});
+const start=d=>{if(!good(d)){try{d=JSON.parse(localStorage.getItem(KEY))}catch{d=null}}if(good(d))s=d;if(s.r&&left()>=0)s.r=false;draw()};
+const h=window.claude?.hot;h?.snapshot?.(()=>s);
+h?.ready?h.ready(start):start(h?.data);
+}
+</script></body></html>
